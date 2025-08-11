@@ -28,6 +28,6 @@ The themes I would like to include in this project are:
 
 Low-Fidelity Prototype
 
-<image src="Hangman-Low-Fidelity.jpg">
+<image src="documentation/Hangman-Low-Fidelity.jpg">
 
 > A simple section for the title, the game content and the footer. The game section will include a canvas along side a "How To Play" window. Doing so, will make the game more accessible to a wider audience.
